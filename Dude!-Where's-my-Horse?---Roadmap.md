@@ -2,7 +2,7 @@
 * ZAWA 1.5.2 support
   * Requires changes to taming
   * Potentially requires changes to isTeleportable
-* All current *enhancement* labeled issues not also marked as *future*.
+* All current issues not marked as *future*.
 
 # 2.1.0 (late February)
 * Proper AI pathing implementation. (May be moved back to 2.0.1 if it's just a simple issue & I'm dumb.)
