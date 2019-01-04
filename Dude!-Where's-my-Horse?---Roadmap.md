@@ -22,3 +22,4 @@
 * Networked message system which transmits entity information instead of TextComponents
 * Handling of DWMH-specific sound events to enable for client-side configurations
 * Full rewrite of config system to separate into server/client sections.
+* All enhancement & bugs marked "future".
